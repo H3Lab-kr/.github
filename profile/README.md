@@ -53,7 +53,7 @@ Contributions are welcome, especially on local runtimes, model compatibility, Ko
 - [**QuantumAI Inc.**](https://github.com/quantumaikr) is our technology partner. H3Lab leads the product and the customer's work; QuantumAI provides software and technical support for inference, agents, security and evaluation.
 - [**AI Lab**](https://github.com/ailab-kr) is a research institute that H3Lab supports with AI PCs. Its open projects include [R2D2OS](https://github.com/ailab-kr/r2d2os), a browser-based environment for robot arms.
 
-The three are separate organisations, and each reports its own results.
+The three are separate organisations.
 
 ## Contact
 

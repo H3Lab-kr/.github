@@ -53,7 +53,7 @@ AI는 기본적으로 내 장비에서 실행됩니다. 클라우드 서비스�
 - [**(주)퀀텀아이**](https://github.com/quantumaikr/.github/blob/main/profile/README.ko.md)는 기술 파트너입니다. H3Lab이 제품과 고객 업무를 맡고, 퀀텀아이가 추론, 에이전트, 보안, 평가 분야의 소프트웨어와 기술을 지원합니다.
 - [**AI Lab**](https://github.com/ailab-kr/.github/blob/main/profile/README.ko.md)은 H3Lab이 AI PC를 지원하는 연구소입니다. 브라우저에서 로봇팔을 다루는 [R2D2OS](https://github.com/ailab-kr/r2d2os) 같은 공개 프로젝트를 운영합니다.
 
-세 곳은 서로 다른 조직이며, 성과도 각자 발표합니다.
+세 곳은 서로 다른 조직입니다.
 
 ## 문의
 
